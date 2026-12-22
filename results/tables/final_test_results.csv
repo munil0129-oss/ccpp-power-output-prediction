@@ -1,0 +1,6 @@
+,RMSE,MAE,R2
+Bagging + regression tree (paper best),3.7232,2.6672,0.9528
+"Tuned Keras MLP, 5-network average (ours)",3.9523,2.9122,0.9468
+"MLP, WEKA defaults (paper)",4.2919,3.3284,0.9373
+Regime-wise linear regression (K-Means),4.3729,3.43,0.9349
+Linear regression,4.5866,3.6251,0.9284

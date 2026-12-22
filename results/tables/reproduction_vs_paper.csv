@@ -1,0 +1,5 @@
+,Paper (Bagging + REPTree),This reproduction (Bagging + tree),Difference
+"RMSE, best fold (MW)",3.787,3.609,-0.178
+"MAE, best fold (MW)",2.818,2.629,-0.189
+"RMSE, 10-fold mean (MW)",4.23,3.701,-0.529
+"MAE, 10-fold mean (MW)",3.22,2.689,-0.531

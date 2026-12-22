@@ -1,0 +1,3 @@
+Regime,Test rows,Linear regression,Regime-wise linear regression (K-Means),Bagging + regression tree (paper best),"Tuned Keras MLP, 5-network average (ours)"
+Cool season,946,4.627,4.502,3.913,4.11
+Warm season,960,4.547,4.242,3.526,3.791
